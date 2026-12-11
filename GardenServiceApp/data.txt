@@ -1,0 +1,9 @@
+DATA LOG
+**************************************************
+Customer Name: oratile
+GARDEN SERVICE: Lawn Mowing
+VAT: R 15.0
+DISCOUNT: R 5.0
+TOTAL: R 110.0
+**************************************************
+
